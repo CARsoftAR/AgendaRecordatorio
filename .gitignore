@@ -1,0 +1,9 @@
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+backend/staticfiles/
+db.sqlite3
+__pycache__/
+.env
+.DS_Store
+*.pyc
